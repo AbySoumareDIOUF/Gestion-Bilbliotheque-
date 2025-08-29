@@ -1,0 +1,125 @@
+:root {
+    --primary-color: #795548; /* Bleu */
+    --secondary-color: #4CAF50; /* Vert */
+    --accent-color: #795548; /* Marron */
+    --light-color: #FFFFFF; /* Blanc */
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #795548;
+    border-color: #0b7dda;
+}
+
+.btn-success {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-accent {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: white;
+}
+
+.btn-accent:hover {
+    background-color: #5d4037;
+    border-color: #5d4037;
+    color: white;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.badge-success {
+    background-color: var(--secondary-color);
+}
+
+.badge-warning {
+    background-color: #ff9800;
+}
+
+.badge-danger {
+    background-color: #f44336;
+}
+
+.alert {
+    border-radius: 10px;
+}
+
+.table th {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.footer {
+    margin-top: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 20px;
+    }
+    
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+}
+
+/* Dans css/style.css */
+.form-label.required::after {
+  content: " *";
+  color: #dc3545;
+}
+
+#studentFields {
+  transition: all 0.3s ease;
+  border-left: 3px solid var(--primary-color);
+  padding-left: 15px;
+  margin: 20px 0;
+}
+
+/* Dans css/style.css */
+.form-label.required::after {
+  content: " *";
+  color: #dc3545;
+}
+
+#studentFields, #librarianFields {
+  transition: all 0.3s ease;
+  border-left: 3px solid var(--primary-color);
+  padding-left: 15px;
+  margin: 20px 0;
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 5px;
+}
